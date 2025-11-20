@@ -659,6 +659,7 @@ dependencies = [
  "log",
  "migration",
  "sea-orm",
+ "serde",
  "sha",
  "sha2",
  "tokio",

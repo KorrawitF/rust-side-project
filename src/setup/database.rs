@@ -7,6 +7,7 @@ pub async  fn connect(config: Arc<Config>) -> Result<DatabaseConnection, sea_orm
     let mut opt = ConnectOptions::new(config.database.connection_string());
     opt.max_connections(100)
         .min_connections(5)
+        .max_connections(10)
         .connect_timeout(Duration::from_secs(8))
         .acquire_timeout(Duration::from_secs(8))
         .idle_timeout(Duration::from_secs(8))
