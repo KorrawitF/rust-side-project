@@ -5,3 +5,4 @@ pub mod controller;
 pub mod service;
 pub mod utils;
 pub mod setup;
+pub mod middlewares;
